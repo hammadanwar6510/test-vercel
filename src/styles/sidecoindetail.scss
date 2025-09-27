@@ -1,0 +1,740 @@
+.coin_sidedetail {
+    .detail_most {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .container_cointdetail {
+        display: flex;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .side_coindetail_container {
+        max-width: 412px;
+        width: 100%;
+        padding: 18px 30px;
+        border-right: 1px solid #F6F6F6;
+        background: #FFF;
+
+        .coin_header_wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+
+            .coin_logo_wrap {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                .coin_logo_imgbox {
+                    width: 44px;
+                    height: 44px;
+                    border-radius: 53.63px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    object-fit: cover;
+                    object-position: center;
+                    overflow: hidden;
+
+                    .coin_logo_img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        object-position: center;
+                    }
+                }
+
+                .coin_title_wrap {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: flex-start;
+                    gap: 6px;
+
+                    .coin_title {
+                        display: flex;
+                        align-items: center;
+                        gap: 4px;
+                        color: #141519;
+                        font-size: 20px;
+                        font-style: normal;
+                        font-weight: 700;
+                        line-height: 100%;
+
+                        .coin_symbol {
+                            color: #616161;
+                            font-size: 12px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+                    }
+
+                    .coin_stats_wrap {
+                        display: flex;
+                        align-items: center;
+                        gap: 4px;
+
+                        .coin_rank {
+                            display: flex;
+                            padding: 4px 6px;
+                            align-items: center;
+                            gap: 3px;
+                            border-radius: 50px;
+                            background: #E7E7E7;
+                            color: #787878;
+                            font-size: 10px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+
+                        .coin_community {
+                            display: flex;
+                            padding: 4px 6px;
+                            align-items: center;
+                            gap: 2px;
+                            color: #888;
+                            font-size: 10px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                            border-radius: 50px;
+                            background: #F0F0F0;
+                        }
+                    }
+                }
+            }
+        }
+
+        .coin_action_wrap {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+
+            .coin_alert_iconbox {
+
+                .coin_alert_img {}
+            }
+
+            .coin_share_text {
+                display: flex;
+                padding: 8px 10px;
+                justify-content: center;
+                align-items: center;
+                gap: 6px;
+                border-radius: 30px;
+                border: 1px solid #EBEBEB;
+                background: #FFF;
+                color: #141519;
+                text-align: center;
+                font-size: 11px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+
+                .coin_share_icon {
+                    color: #141519;
+                    text-align: center;
+                    font-size: 11px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+            }
+        }
+
+        .coin_price {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 12px;
+            width: 100%;
+            margin-top: 20px;
+
+            .coin_price_heading {
+                color: #141519;
+                text-align: center;
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+            }
+
+            .coin_price_change_wrap {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                .coin_price_value {
+                    color: #141519;
+                    font-size: 30px;
+                    font-style: normal;
+                    font-weight: 700;
+                    line-height: 100%;
+
+                }
+
+                .coin_price_arrow {
+                    margin-right: -8px;
+                }
+
+                .coin_price_percent {
+                    color: #16C784;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+            }
+
+            .coin_price_detail_wrap {
+                display: flex;
+                align-items: flex-start;
+                gap: 8px;
+                width: 100%;
+
+                .coin_price_detail_inner {
+                    border-radius: 10px;
+                    border: 1px solid #EBEBEB;
+                    background: rgba(255, 255, 255, 0.39);
+                    display: flex;
+                    padding: 10px;
+                    justify-content: space-between;
+                    align-items: center;
+                    width: 100%;
+
+                    .coin_price_detail_label {
+                        color: #464646;
+                        font-size: 11px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                    }
+
+                    .coin_price_detail_value_wrap {
+                        display: flex;
+                        align-items: center;
+                        gap: 4px;
+
+                        .coin_price_btc {
+                            color: #141519;
+                            font-size: 11px;
+                            font-style: normal;
+                            font-weight: 700;
+                            line-height: 100%;
+                        }
+
+                        .coin_price_btc_arrow {}
+
+                        .coin_price_btc_percent {
+                            color: #16C784;
+                            font-size: 10px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+                    }
+                }
+            }
+        }
+
+        .movment_cards {
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 8px;
+            width: 100%;
+
+            .movment_card {
+                display: flex;
+                align-items: flex-start;
+                gap: 8px;
+                width: 100%;
+
+                .movment_card_content {
+                    display: flex;
+                    padding: 12px;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    gap: 8px;
+                    width: 100%;
+                    border-radius: 10px;
+                    background: rgba(0, 112, 197, 0.08);
+
+
+                    .movment_card_title {
+                        color: #626262;
+                        font-size: 12px;
+                        font-style: normal;
+                        font-weight: 400;
+                        line-height: 100%;
+                    }
+
+                    .movment_card_value_wrap {
+                        display: flex;
+                        align-items: center;
+                        gap: 8px;
+
+                        .movment_card_value {
+                            color: #141519;
+                            font-size: 14px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+
+                        .movment_card_arrow {
+                            margin-right: -6px;
+
+                        }
+
+                        .movment_card_percent {
+                            color: #16C784;
+                            font-size: 10px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+                    }
+                }
+            }
+        }
+
+        .price_performance {
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #EBEBEB;
+            background: #FAFAFA;
+
+            .price_performance_header {
+                display: flex;
+                width: 100%;
+                justify-content: space-between;
+                align-items: center;
+
+                .price_performance_title {
+
+                    color: #141519;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+
+
+                .dropdown {
+                    .dropdown-toggle::after {
+                        display: none;
+                    }
+
+
+
+                    .dropdown-toggle {
+                        border-radius: 50px;
+                        background: rgba(0, 112, 197, 0.10);
+                        display: flex;
+                        padding: 6px 10px;
+                        align-items: center;
+                        gap: 5px;
+                        color: #141519;
+                        text-align: center;
+                        font-size: 12px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                        border: none;
+                    }
+
+                    .dropdown-menu {
+                        padding: 0px;
+
+                        .dropdown-item {
+                            padding: 10px;
+                            border-bottom: 1px solid gainsboro;
+                            color: #141519;
+                            font-size: 12px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+                    }
+                }
+            }
+
+            .price_performance_high_wrap {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+                margin-top: 11px;
+                margin-bottom: 10px;
+
+                .price_performance_high {
+                    display: flex;
+                    align-items: center;
+                    gap: 5px;
+                    color: #383838;
+                    text-align: center;
+                    font-size: 10px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+
+                    .price_performance_high_label {
+                        color: #626262;
+                        text-align: center;
+                        font-size: 10px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                    }
+                }
+            }
+
+            .price_performance_progressbar {
+                height: 6px;
+                width: 100%;
+                color: #0070C5;
+                margin-bottom: 12px;
+                border-bottom: 1px solid #EBEBEB;
+            }
+
+            .price_performance_ath_wrap {
+                display: flex;
+                width: 100%;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 12px;
+
+                .price_performance_ath_title {
+                    color: #626262;
+                    text-align: center;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+
+                .price_performance_ath_value_wrap {
+                    display: flex;
+                    align-items: center;
+                    gap: 4px;
+
+
+                    .price_performance_ath_value {
+                        color: #141519;
+                        font-size: 12px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                    }
+
+                    .price_performance_ath_arrow {
+                        margin-right: -2px;
+                    }
+
+                    .price_performance_ath_percent {
+                        color: #EA3943;
+                        font-size: 10px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                    }
+
+                    .green {
+                        color: #16C784;
+                    }
+                }
+            }
+        }
+
+        .user_conection {
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            width: 100%;
+            border-radius: 10px;
+            border: 1px solid #EBEBEB;
+            overflow: hidden;
+
+            .user_conection_item {
+                display: flex;
+                height: 40px;
+                padding: 12px;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+                border-bottom: 1px solid #EBEBEB;
+                background: #FFF;
+
+                .user_conection_label {
+                    color: #626262;
+                    text-align: center;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+
+                .detail_top {
+                    display: flex;
+                    align-items: center;
+                    gap: 4px;
+
+                    .dropdown {
+                        .dropdown-toggle::after {
+                            display: none;
+                        }
+
+                        .dropdown-toggle {
+                            border-radius: 50px;
+                            background: #F2F2F2;
+                            border: none;
+                            display: flex;
+                            padding: 6px;
+                            align-items: center;
+                            gap: 5px;
+                            color: #141519;
+                            text-align: center;
+                            font-size: 12px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+
+                        .valutedropmenu {
+                            height: 100px;
+                            overflow-y: auto;
+                        }
+
+                        .dropdown-menu {
+                            padding: 0px;
+
+                            .dropdown-item {
+                                padding: 10px;
+                                border-bottom: 1px solid gainsboro;
+                                color: #141519;
+                                font-size: 12px;
+                                font-style: normal;
+                                font-weight: 500;
+                                line-height: 100%;
+
+                                .inner_valute {
+                                    display: flex;
+                                    align-items: center;
+                                    gap: 5px;
+                                    color: #141519;
+                                    font-size: 12px;
+                                    font-style: normal;
+                                    font-weight: 500;
+                                    line-height: 100%;
+
+                                    .imginner_valute {
+                                        width: 22px;
+                                        height: 22px;
+                                        border-radius: 53.63px;
+                                        display: flex;
+                                        justify-content: center;
+                                        align-items: center;
+                                        object-fit: cover;
+                                        object-position: center;
+                                        overflow: hidden;
+
+                                        .valute_icon {
+                                            width: 100%;
+                                            height: 100%;
+                                            object-fit: cover;
+                                            object-position: center;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .user_conection_value {
+                    display: flex;
+                    padding: 6px 10px;
+                    align-items: center;
+                    gap: 5px;
+                    border-radius: 50px;
+                    background: rgba(0, 0, 0, 0.06);
+                    color: #000;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                    cursor: pointer;
+
+                }
+
+                .connect_vale_elipsis {
+                    width: 117px;
+                    text-overflow: ellipsis;
+                    overflow: hidden;
+                    white-space: nowrap;
+                }
+            }
+        }
+
+        .amount_token {
+            border-radius: 10px;
+            border: 1px solid #EBEBEB;
+            background: #FFF;
+            display: flex;
+            padding: 12px;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 12px;
+            width: 100%;
+            margin-top: 20px;
+
+
+            .amount_token_title {
+                color: #141519;
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+            }
+
+            .amount_token_box {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                width: 100%;
+                border-radius: 12px;
+                border: 1px solid #EBEBEB;
+                overflow: hidden;
+
+                .border_row {
+                    border-bottom: 1px solid #EBEBEB;
+                    background: #FFF !important;
+                }
+
+                .amount_token_row {
+                    display: flex;
+                    padding: 13px 15px;
+                    justify-content: space-between;
+                    align-items: center;
+                    width: 100%;
+                    background: #FBFBFB;
+
+                    .amount_token_content {
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+
+                        .amount_token_img_wrap {
+                            width: 28px;
+                            height: 28px;
+                            border-radius: 53.63px;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            object-fit: cover;
+                            object-position: center;
+                            overflow: hidden;
+
+                            .amount_token_img {
+                                width: 100%;
+                                height: 100%;
+                                object-fit: cover;
+                                object-position: center;
+                            }
+                        }
+
+                        .amount_token_info {
+                            display: flex;
+                            flex-direction: column;
+                            justify-content: center;
+                            align-items: flex-start;
+                            gap: 4px;
+
+                            .amount_token_name {
+                                color: #141519;
+                                text-align: center;
+                                font-size: 12px;
+                                font-style: normal;
+                                font-weight: 500;
+                                line-height: 100%;
+                            }
+
+                            .amount_token_symbol {
+                                color: #626262;
+                                font-size: 12px;
+                                font-style: normal;
+                                font-weight: 500;
+                                line-height: 100%;
+                            }
+                        }
+                    }
+
+                    .amount_token_value {
+                        color: #141519;
+                        text-align: center;
+                        font-size: 16px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                    }
+                }
+            }
+        }
+
+
+    }
+
+    .mobile_chartview {
+        display: none;
+    }
+
+    .desktop_chartview {
+        width: 100%;
+
+    }
+
+    .tranform_rotatesvg,
+    .price_performance_dropdown_arrow {
+        transition: transform 0.25s ease;
+        transform-origin: 50% 50%;
+    }
+
+    .tranform_rotatesvg.rotate,
+    .price_performance_dropdown_arrow.rotate {
+        transform: rotate(180deg);
+    }
+}
+
+@media(max-width:991px) {
+    .desktop_chartview {
+        display: none;
+
+    }
+
+    .mobile_chartview {
+        display: block !important;
+        width: 100%;
+    }
+
+    .coin_sidedetail .container_cointdetail {
+        display: flex;
+        flex-direction: column;
+
+    }
+}

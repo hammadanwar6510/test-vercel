@@ -1,0 +1,114 @@
+.uptodate__main {
+    padding: 22px 30px;
+    border-top: 1px solid #ebebeb;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .uptodate__left {
+        .heading {
+            color: #141519;
+            font-family: "helvetica";
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 100%;
+            /* 18px */
+
+            span {
+                font-size: 12px;
+                color: #656565;
+                font-weight: 500;
+                line-height: 120%;
+                font-style: normal;
+                display: block;
+                margin-top: 10px;
+            }
+        }
+    }
+
+    .uptodate__right {
+        position: relative;
+
+        input {
+            border-radius: 15px;
+            border: 1px solid #e5e5e5;
+            background: #fafafa;
+            padding: 8px 8px 8px 20px;
+            height: 56px;
+            width: 434px;
+            color: #000;
+            font-family: "helvetica";
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 100%;
+            /* 12px */
+            border: none;
+
+            &:focus {
+                border: none;
+                outline: none;
+            }
+
+            &::placeholder {
+                color: #8e8e8e;
+                font-family: "helvetica";
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+                /* 12px */
+            }
+        }
+
+        .subscribe {
+            border-radius: 40px;
+            background: #0070c5;
+            padding: 14px 20px;
+            position: absolute;
+            right: 8px;
+            border: none;
+            color: #fff;
+            text-align: center;
+            font-family: "helvetica";
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 100%;
+            /* 12px */
+            top: 50%;
+            transform: translate(0, -50%);
+        }
+    }
+}
+
+@media only screen and (max-width: 990px) {
+    .uptodate__main {
+        flex-direction: column;
+        gap: 32px;
+        padding: 22px 20px !important;
+    }
+
+    .uptodate__main .uptodate__left .heading {
+        font-size: 14px;
+        text-wrap: nowrap;
+
+        span {
+            font-size: 12px;
+            text-wrap: wrap;
+            text-align: left;
+        }
+    }
+
+    .uptodate__main .uptodate__right input {
+        width: inherit;
+
+    }
+
+    .uptodate__main .uptodate__right {
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,245 @@
+.myprofile_main {
+
+    .myprofile_header {
+        max-width: 850px;
+        width: 100%;
+        padding: 30px 30px 0px 30px;
+        margin: 0 auto;
+        border-right: 1px solid #F6F6F6;
+        border-left: 1px solid #F6F6F6;
+        background: #FFF;
+
+        .myprofile_banner {
+            width: 790px;
+            height: 211px;
+            border-radius: 15.63px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            object-fit: cover;
+            object-position: center;
+            overflow: hidden;
+
+            .myprofile_banner_img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center;
+            }
+        }
+
+        .profiledetail_prnt {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+
+        }
+
+        .myprofile_content {
+
+            display: flex;
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 8px;
+            width: 100%;
+            padding: 16px 18px;
+            border-radius: 15px;
+            border: 1px solid #EBEBEB;
+            background: #FFF;
+            width: 100%;
+
+            .myprofile_user_wrapper {
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+                width: 100%;
+
+                .myprofile_user {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+
+                    .myprofile_user_img_wrapper {
+                        width: 60px;
+                        height: 60px;
+                        border-radius: 80px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        object-fit: cover;
+                        object-position: center;
+                        overflow: hidden;
+
+                        .myprofile_user_img {
+                            width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                            object-position: center;
+                        }
+                    }
+
+                    .myprofile_user_details {
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: flex-start;
+                        gap: 6px;
+
+                        .myprofile_username {
+                            display: flex;
+                            align-items: center;
+                            gap: 4px;
+                            color: #141519;
+                            font-size: 20px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+
+                            .myprofile_verified_icon {}
+                        }
+
+                        .myprofile_userhandle {
+                            color: #5C5E60;
+                            font-size: 12px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                        }
+                    }
+                }
+
+                .myprofile_edit_link {
+                    text-decoration: none;
+
+                    .myprofile_edit_btn {
+                        display: flex;
+                        padding: 9px 14px;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 6px;
+                        border-radius: 30px;
+                        background: rgba(0, 112, 197, 0.12);
+                        border: none;
+                        color: #0070C5;
+                        text-align: center;
+                        font-size: 11px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+
+                    }
+                }
+            }
+
+            .myprofile_bio {
+                margin-top: 7px;
+                color: #3D3D3D;
+                font-size: 14px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 120%;
+            }
+
+            .myprofile_joined {
+                display: flex;
+                align-items: center;
+                gap: 2px;
+                text-align: center;
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+                color: #141519;
+
+                .myprofile_joined_label {
+                    color: #626262;
+                    text-align: center;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+            }
+        }
+
+        .myprofile_stats {
+
+            border-radius: 15px;
+            border: 1px solid #EBEBEB;
+            display: flex;
+            max-width: 234px;
+            width: 100%;
+            flex-direction: column;
+            align-items: flex-start;
+            overflow: hidden;
+
+
+            .myprofile_stat_item {
+                border-bottom: 1px solid #EBEBEB;
+                background: #FFF;
+                padding: 16px 12px;
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                .myprofile_stat_label {
+                    color: #626262;
+                    text-align: center;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+
+                .myprofile_stat_value {
+                    color: #141519;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                    text-transform: capitalize;
+                }
+            }
+
+            .myprofile_socials {
+                background: #FFF;
+                padding: 10.38px;
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                .myprofile_stat_label {
+                    color: #626262;
+                    text-align: center;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+
+                .myprofile_social_icons {
+                    display: flex;
+                    align-items: center;
+                    gap: 4px;
+
+
+                    .myprofile_social_icon {}
+                }
+            }
+        }
+    }
+
+}
+
+.myprofile_header {
+    max-width: 850px;
+    width: 100%;
+    padding: 8px 30px 30px 30px;
+    margin: 0 auto;
+    border-right: 1px solid #F6F6F6;
+    border-left: 1px solid #F6F6F6;
+    background: #FFF;
+}

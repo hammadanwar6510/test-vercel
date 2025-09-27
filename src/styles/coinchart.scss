@@ -1,0 +1,149 @@
+.chartheader {
+    width: 100%;
+
+    .chartcontainer {
+        width: 100%;
+
+        .chart_links_wrap {
+            display: flex;
+            padding-right: 30px;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            border-bottom: 1px solid #EBEBEB;
+
+            .chart_links {
+                display: flex;
+                align-items: center;
+
+                .chart_link.active {
+                    color: #0070C5;
+                    border-bottom: 1px solid #0070C5;
+                }
+
+                .chart_link {
+                    display: flex;
+                    padding: 18px 20px;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 6px;
+                    width: 100%;
+                    color: #5C5E60;
+                    text-align: center;
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                    white-space: nowrap;
+                }
+
+                .chart_link.active {
+                    border-bottom: 1px solid #0070C5;
+                    color: #0070C5;
+                }
+            }
+
+            .chart_actions {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+
+                .chart_action_item {
+
+                    display: flex;
+                    height: 34px;
+                    padding: 10px 16px;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 6px;
+                    border-radius: 30px;
+                    background: rgba(0, 112, 197, 0.10);
+
+                    .chart_action_icon {}
+
+                    .chart_action_text {
+                        color: #0070C5;
+                        text-align: center;
+                        font-size: 12px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                    }
+                }
+            }
+        }
+
+        .chart_img {
+            width: 100%;
+
+            .img_chart_chld {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.mobilecahrtimg {
+    display: none;
+}
+
+@media(max-width:991px) {
+    .chartheader .chartcontainer .chart_links_wrap {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        padding: 20px 20px 0px 20px;
+        gap: 10px;
+    }
+
+
+    .chartheader .chartcontainer .chart_links_wrap .chart_links {
+        width: 100%;
+    }
+
+    .coin_sidedetail .side_coindetail_container {
+        padding: 18px 20px;
+        max-width: inherit;
+    }
+}
+
+@media(max-width:691px) {
+    .chartheader .chartcontainer .chart_links_wrap .chart_links::-webkit-scrollbar {
+        display: none;
+    }
+
+
+
+    .mobilecahrtimg {
+        max-width: 690px;
+        width: 100%;
+
+    }
+
+    .chartheader .chartcontainer .chart_links_wrap .chart_links .chart_link {
+        padding: 18px 18px;
+    }
+
+    .mobilecahrtimg {
+        display: none;
+    }
+
+    .chart_img {
+        display: none !important;
+    }
+
+    .coin_sidedetail .side_coindetail_container {
+        max-width: inherit;
+    }
+
+    .coin_sidedetail .side_coindetail_container {
+        border-right: none;
+    }
+}
+
+@media(max-width:375px) {
+    .chartheader .chartcontainer .chart_links_wrap .chart_links {
+        width: 357px;
+        overflow-x: auto;
+    }
+}

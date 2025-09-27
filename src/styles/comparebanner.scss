@@ -1,0 +1,186 @@
+.banner_prntnew {
+
+    position: relative;
+
+
+    .bannnerchld {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+
+        .main-banner-video {
+            position: absolute;
+            height: 100%;
+
+            object-fit: cover;
+            object-position: center;
+            top: 0;
+            right: 0;
+            width: 100%;
+            z-index: -1;
+            mix-blend-mode: darken;
+        }
+
+        .cnt_banner {
+            padding-top: 113px;
+            padding-bottom: 50px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            .heading_banner {
+                color: #141519;
+                text-align: center;
+                font-family: "helvetica";
+                font-size: 44px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 100%;
+                margin-bottom: 25px;
+                max-width: 568px;
+                width: 100%;
+                z-index: -1;
+            }
+
+            .text_banner {
+                color: #656565;
+                text-align: center;
+                font-family: "helvetica";
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 100%;
+                margin-bottom: 30px;
+            }
+
+            .banner_btn {
+                padding: 18px 45px;
+                border-radius: 40px;
+                background: #0070C5;
+                border: none;
+                color: #FFF;
+                text-align: center;
+                font-family: "helvetica";
+                font-size: 14px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+            }
+
+            .inputsearch_banner {
+                margin-top: 50px;
+                position: relative;
+                max-width: 672px !important;
+                width: 100%;
+
+                .input_banner {
+                    border-radius: 15px;
+                    border: 1px solid #EBEBEB !important;
+                    background: #FFF;
+                    padding: 22px 22px 22px 42px;
+                    width: 100%;
+                    outline: none;
+                    color: #000;
+                    font-family: "helvetica";
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 100%;
+
+
+                    &::placeholder {
+                        color: #888;
+                        font-family: "helvetica";
+                        font-size: 14px;
+                        font-style: normal;
+                        font-weight: 400;
+                        line-height: 100%;
+                    }
+                }
+
+            }
+
+            .svg_search_banner {
+                position: absolute;
+                top: 24px;
+                left: 22px;
+            }
+        }
+    }
+
+    .card_prnt_portfolio {
+        display: flex;
+        max-width: 920px;
+        width: 100%;
+        align-items: center;
+        gap: 12px;
+
+        .first_card_portfolio {
+            cursor: pointer;
+            display: flex;
+            padding: 16px 15px 18px 15px;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 60px;
+            flex: 1 0 0;
+            border-radius: 10px;
+            border: 1px solid #EBEBEB;
+            background: #FFF;
+
+            .cnt_text {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-start;
+                gap: 5px;
+                width: 100%;
+
+                .text_tag {
+                    color: #141519;
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                    text-transform: capitalize;
+                }
+
+                .para_cardone {
+                    color: #656565;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 100%;
+                }
+            }
+        }
+    }
+}
+
+@media(max-width:991px) {
+    .banner_prntnew .bannnerchld .cnt_banner {
+        padding: 20px;
+    padding-top: 113px;
+    padding-bottom: 50px;
+    display: flex
+;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner_prntnew .bannnerchld .cnt_banner .heading_banner {
+    color: #141519;
+    text-align: center;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 100%;
+    margin-bottom: 25px;
+    max-width: 568px;
+    width: 100%;
+    z-index: -1;
+}
+}

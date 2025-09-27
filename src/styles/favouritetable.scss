@@ -1,0 +1,91 @@
+.favourittable_main {
+    .favourittable_header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+
+        .favourittable_title {
+            color: #141519;
+            font-size: 26px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 100%;
+        }
+
+        .favourittable_actions {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+
+            .favourittable_btn_new {
+                border-radius: 38px;
+                background: #0070C5;
+                padding: 10px 16px;
+                color: #FFF;
+                text-align: center;
+                font-size: 14px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+            }
+
+            .favourittable_btn_customize {
+                padding: 10px 16px;
+                display: flex;
+                align-items: center;
+                gap: 6px;
+
+
+                .favourittable_customize_icon {}
+
+                .favourittable_customize_text {
+                    color: #0070C5;
+                    text-align: center;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+            }
+
+            .favourittable_options_icon {}
+        }
+    }
+
+    .favourittable_subheader {
+        display: flex;
+        width: 100%;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid #EBEBEB;
+
+        .favourittable_tabs {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+
+            .favourittable_tab {
+                padding: 14px 16px;
+                color: #616161;
+                text-align: center;
+                font-family: "Helvetica Now Display";
+                font-size: 14px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+
+                &--active {
+
+                    color: #0070C5;
+                    border-bottom: 1px solid #0070C5;
+                }
+            }
+        }
+
+        .favourittable_summary {}
+    }
+
+}

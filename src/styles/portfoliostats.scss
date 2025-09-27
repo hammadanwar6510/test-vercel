@@ -1,0 +1,293 @@
+.myportfolio_section {
+
+    .myportfolio_container {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+
+        .myportfolio_lefttabs {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            max-width: 277px;
+            width: 100%;
+
+            .active_tab {
+                border-bottom: 1px solid #EBEBEB;
+                background: #F5F9FD;
+            }
+
+            .myportfolio_header_button {
+                padding: 16px 22px 16px 30px;
+                width: 100%;
+
+                .button_create_flow {
+                    padding: 10px 16px;
+                    border-radius: 38px;
+                    background: #EBF4FB;
+                    color: #0070C5;
+                    text-align: center;
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                    width: 100%;
+                    border: none;
+                }
+            }
+
+            .myportfolio_header {
+                border-bottom: 1px solid #EBEBEB;
+                background: #FAFAFA;
+                display: flex;
+                padding: 16px 22px 16px 30px;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+
+                .myportfolio_title {
+                    color: #656565;
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+
+                .myportfolio_morebtn {
+                    .myportfolio_moreicon {}
+                }
+
+
+            }
+
+            .active {
+                border-bottom: 1px solid var(--Primary-Blue, #0070C5);
+                background: rgba(0, 112, 197, 0.08);
+            }
+
+            .myportfolio_card {
+                display: flex;
+                padding: 14px 22px 14px 30px;
+                align-items: center;
+                gap: 10px;
+                cursor: pointer;
+                width: 100%;
+
+                .myportfolio_cardimg {
+                    .myportfolio_img {}
+                }
+
+                .myportfolio_cardcontent {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: flex-start;
+                    gap: 3px;
+
+                    .myportfolio_cardtitle {
+                        color: #141519;
+                        font-size: 14px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                    }
+
+                    .myportfolio_cardvalue {
+                        color: #888;
+                        text-align: center;
+                        font-size: 12px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                    }
+                }
+            }
+        }
+
+        .myportfolio_right {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .category_display {
+            display: none;
+
+            svg {
+                cursor: pointer;
+            }
+        }
+    }
+}
+
+.cnt_desktop {
+
+    width: 100%;
+}
+
+.mobile_desktop {
+    display: none;
+    width: 100%;
+}
+
+@media(max-width:991px) {
+    .myportfolio_right {
+        display: block;
+    }
+
+    .mobile_desktop {
+        display: block !important;
+    }
+
+    .cnt_desktop {
+        display: none !important;
+    }
+
+    .myportfolio_section .myportfolio_container .myportfolio_lefttabs {
+        display: none !important;
+    }
+
+    .myportfolio_section .myportfolio_container {
+        flex-direction: column;
+    }
+
+    .myportfolio_section .myportfolio_container .myportfolio_lefttabs {
+        max-width: inherit;
+    }
+
+    .category_display {
+        display: block !important;
+        width: 100%;
+    }
+
+    .myportfolio_container .categories_top {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        border-bottom: 1px solid var(--Primary-Blue, #0070c5);
+        background: rgba(0, 112, 197, 0.08);
+
+        .categoriesheading {
+            color: #141519;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 100%;
+        }
+    }
+
+    .assetswallet .markit_leftsss {
+        flex-direction: row;
+        max-width: inherit;
+    }
+
+    .assetswallet .ai_summery {
+        flex-direction: column;
+
+    }
+
+    .myportfolio_lefttabs_offcanvas {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+
+        .active_tab {
+            border-bottom: 1px solid #EBEBEB;
+            background: #F5F9FD;
+        }
+
+        .myportfolio_header_button {
+            padding: 16px 22px 16px 30px;
+            width: 100%;
+
+            .button_create_flow {
+                padding: 10px 16px;
+                border-radius: 38px;
+                background: #EBF4FB;
+                color: #0070C5;
+                text-align: center;
+                font-size: 14px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+                width: 100%;
+                border: none;
+            }
+        }
+
+        .myportfolio_header {
+            border-bottom: 1px solid #EBEBEB;
+            background: #FAFAFA;
+            display: flex;
+            padding: 16px 22px 16px 30px;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+
+            .myportfolio_title {
+                color: #656565;
+                font-size: 14px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+            }
+
+            .myportfolio_morebtn {
+                .myportfolio_moreicon {}
+            }
+
+
+        }
+
+        .active {
+            border-bottom: 1px solid var(--Primary-Blue, #0070C5);
+            background: rgba(0, 112, 197, 0.08);
+        }
+
+        .myportfolio_card {
+            display: flex;
+            padding: 14px 22px 14px 30px;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            width: 100%;
+
+            .myportfolio_cardimg {
+                .myportfolio_img {}
+            }
+
+            .myportfolio_cardcontent {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-start;
+                gap: 3px;
+
+                .myportfolio_cardtitle {
+                    color: #141519;
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+
+                .myportfolio_cardvalue {
+                    color: #888;
+                    text-align: center;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                    background: transparent !important;
+                    padding: 0px !important;
+                    border: none !important;
+                }
+            }
+        }
+    }
+}

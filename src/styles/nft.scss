@@ -1,0 +1,156 @@
+.nft_parent {
+
+    .nft_header_wrapper {
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+        padding: 5px 25px 15px 25px;
+        border-radius: 15px;
+        border: 1px solid #EBEBEB;
+        background: #FFF;
+        margin-bottom: 22px;
+
+        .nft_title {
+            color: #141519;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 100%;
+            padding: 16px 15px;
+        }
+
+        .nft_card_wrapper {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            width: 100%;
+
+
+            .nft_card {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 5px;
+                border-radius: 10px;
+                border: 1px solid #EBEBEB;
+                width: 100%;
+                gap: 5px;
+
+                .nft_image_wrapper {
+                    width: 100%;
+                    height: 195px;
+                    border-radius: 10px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    object-fit: cover;
+                    object-position: center;
+                    overflow: hidden;
+
+                    .nft_image {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        object-position: center;
+                    }
+                }
+
+                .nft_content {
+                    display: flex;
+                    padding: 10px;
+                    justify-content: space-between;
+                    align-items: center;
+                    width: 100%;
+                    border-radius: 10px;
+                    background: #F0F7FC;
+
+                    .nft_text_wrapper {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: flex-start;
+                        gap: 8px;
+
+                        .nft_collection_name {
+                            color: #363636;
+                            font-size: 10px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+
+                        .nft_item_title {
+                            color: #141519;
+                            font-size: 12px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+                    }
+
+                    .nft_price_wrapper {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: flex-end;
+                        gap: 8px;
+
+                        .nft_price_label {
+                            color: #363636;
+                            font-size: 10px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+
+                        .nft_price_content {
+                            display: flex;
+                            align-items: center;
+                            gap: 3px;
+
+                            .nft_price_icon_wrapper {
+                                width: 14px;
+                                height: 14px;
+                                border-radius: 50px;
+                                display: flex;
+                                justify-content: center;
+                                align-items: center;
+                                object-fit: cover;
+                                object-position: center;
+                                overflow: hidden;
+
+                                .nft_price_icon {
+                                    width: 100%;
+                                    height: 100%;
+                                    object-fit: cover;
+                                    object-position: center;
+                                }
+                            }
+
+                            .nft_price_value {
+                                color: #141519;
+                                font-size: 12px;
+                                font-style: normal;
+                                font-weight: 500;
+                                line-height: 100%;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+@media(max-width:991px) {
+    .nft_parent .nft_header_wrapper .nft_card_wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+    }
+
+    .nft_parent .nft_header_wrapper {
+        margin-bottom: 22px;
+        padding: 5px 16px 15px 16px;
+    }
+}

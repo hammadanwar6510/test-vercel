@@ -1,0 +1,281 @@
+.articles_main {
+    display: flex;
+    align-items: stretch;
+    padding-right: 30px;
+
+    .categories_top {
+        display: none;
+
+        svg {
+            cursor: pointer;
+        }
+    }
+
+    .page_left {
+        background: #fbfbfb;
+        padding: 16px 10px;
+
+        .categories {
+            display: flex;
+            flex-direction: column;
+            border-radius: 12px;
+            border-left: 1px solid #ebebeb;
+            border-right: 1px solid #ebebeb;
+            background: #fff;
+            width: 260px;
+
+            .heading {
+                color: #141519;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 100%;
+                border-radius: 12px 12px 0 0;
+                border-top: 1px solid #ebebeb;
+                padding: 16px 20px !important;
+                border-bottom: 1px solid #ebebeb;
+            }
+
+            span {
+                border-bottom: 1px solid #ebebeb;
+                background: #fff;
+                padding: 14px 20px;
+                color: #5c5e60;
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+                width: 100%;
+
+                a {
+                    text-decoration: none;
+                    color: #5c5e60;
+                }
+
+                &:last-child {
+                    border-radius: 0 0 12px 12px;
+                }
+            }
+        }
+    }
+
+    .page_center {
+        border-right: 1px solid #f6f6f6;
+        border-left: 1px solid #f6f6f6;
+        background: #fff;
+        padding: 16px 30px;
+        width: 100%;
+    }
+
+    .page_right {
+        background: #fbfbfb;
+        padding: 16px 10px;
+    }
+
+    .topwriters {
+        display: flex;
+        flex-direction: column;
+        width: 260px;
+        border-left: 1px solid #ebebeb;
+        border-right: 1px solid #ebebeb;
+        background: #fff;
+        border-radius: 12px;
+
+        .heading_container {
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ebebeb;
+            background: #fff;
+            padding: 16px 20px;
+
+            .heading {
+                color: #141519;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 100%;
+                /* 16px */
+            }
+
+            .seeall {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                color: #141519;
+                text-align: center;
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+                /* 12px */
+            }
+        }
+
+        .topwiter {
+            border-bottom: 1px solid #ebebeb;
+            background: #fff;
+            padding: 7px 20px;
+            display: flex;
+            align-items: center;
+
+            .imgprofile {
+                width: 26px;
+                height: 26px;
+                border-radius: 53.63px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                object-fit: cover;
+                object-position: center;
+                overflow: hidden;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    object-position: center;
+                }
+            }
+
+            .topwriter__name {
+                color: #141519;
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+                /* 12px */
+                margin-left: 8px !important;
+                margin-right: 4px !important;
+            }
+
+            &:last-child {
+                border-radius: 0 0 12px 12px;
+            }
+        }
+    }
+}
+
+.categoriesheading {
+    color: #141519;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 100%;
+    /* 16px */
+}
+
+.categories__offcanvas {
+    height: 100% !important;
+
+    .btn-close {
+        display: none;
+    }
+
+    .offcanvas-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px;
+        border-bottom: 1px solid #ebebeb;
+        background: #fff;
+        border-top: 1px solid #ebebeb;
+        border-radius: 12px 12px 0 0;
+    }
+
+    .offcanvas-body {
+        padding: 0;
+
+        p {
+            border-bottom: 1px solid #ebebeb;
+            background: #fff;
+            padding: 20px !important;
+            color: #5c5e60;
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 100%;
+
+            /* 12px */
+            a {
+                color: #5c5e60;
+            }
+
+            &:last-child {
+                border-radius: 0 0 12px 12px;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    .articles_main {
+        flex-direction: column;
+        padding-right: 0px;
+    }
+
+    .articles_main .page_left {
+        display: none;
+    }
+
+    .articles_main .page_center {
+        padding-left: 20px;
+        padding-right: 20px;
+        border: 0px;
+    }
+
+    .articles_main .articles__main .articles__top {
+        flex-direction: column;
+    }
+
+    .articles_main .articles__main {
+        padding: 5px 16px 15px 16px;
+    }
+
+    .articles_main .page_right {
+        display: none;
+    }
+
+    .articles_main .articles__main .articles__top .tabs .hidden {
+        display: block !important;
+    }
+
+    .articles_main .topwriters {
+        width: 100% !important;
+    }
+
+    .articles_main .categories_top {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        border-bottom: 1px solid var(--Primary-Blue, #0070c5);
+        background: rgba(0, 112, 197, 0.08);
+    }
+
+    .categories__offcanvas .offcanvas-header {
+        border-radius: 0px;
+    }
+
+    .categories__offcanvas .offcanvas-body p:last-child {
+        border-radius: 0px;
+    }
+
+    .articles__main .articles__top .tabs {
+        width: 100%;
+    }
+
+    .articles__main .articles__top .tabs .tab {
+        width: 100%;
+    }
+
+    .articles__main .articles__top .tabs .tab {
+        padding: 19px 10px !important;
+    }
+
+    .articles_main .topwriters .topwiter {
+        padding: 14px 16px !important;
+    }
+}

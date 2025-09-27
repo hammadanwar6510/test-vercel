@@ -1,0 +1,474 @@
+.defi_prnt {
+    margin-top: 22px;
+
+    .mainbox {
+        border-radius: 15px;
+        border: 1px solid #ebebeb;
+
+        background: #fff;
+        padding: 5px 16px 15px 16px;
+        margin-bottom: 22px;
+
+
+        .total_assets_defi {
+            margin-top: 18px;
+            margin-bottom: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 12px;
+
+            .defi_text {
+                color: #656565;
+                text-align: center;
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 100%;
+            }
+
+            .deft_assets {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                /* 22px */
+                .text_margin {
+                    color: #141519;
+                    font-size: 22px;
+                    font-style: normal;
+                    font-weight: 700;
+                    line-height: 100%;
+                }
+
+                .assets_up_down {
+                    display: flex;
+                    align-items: center;
+                    gap: 3px;
+                    color: #16C784;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+            }
+        }
+
+        .uppercontent {
+            border-bottom: 1px solid #ebebeb;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+
+            h2 {
+                color: #141519;
+                padding: 16px 15px 16px 0;
+                font-size: 18px;
+                font-style: normal;
+                font-family: "helvetica";
+                font-weight: 700;
+                line-height: 100%;
+                /* 18px */
+            }
+
+            .drop_main_mobile {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+            }
+
+            .rightside {
+
+
+                .dropdown-toggle::after {
+                    flex-shrink: 0;
+                    width: 12px;
+                    height: 12px;
+                    margin: 0px;
+                    content: "";
+                    background: url(/_next/static/media/acc.5d7619b2.svg) !important;
+                    background-repeat: no-repeat;
+                    background-position: center;
+                    transition: transform 0.2s ease-in-out !important;
+                    border: none;
+                }
+
+                .dropdown {
+
+
+                    .dropdown-toggle {
+                        background: transparent;
+                        display: flex;
+                        padding: 0px;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 6px;
+                        color: #141519;
+                        text-align: center;
+                        font-size: 12px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                        border: none;
+
+                    }
+
+                    .dropdown-menu {
+                        padding: 0px;
+
+                        .dropdown-item {
+                            padding: 10px;
+                            border-bottom: 1px solid gainsboro;
+                            color: #141519;
+                            font-size: 12px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+                    }
+                }
+            }
+        }
+
+        .maintabsss {
+            .bannertabs {
+                display: flex;
+                // max-width: 368px;
+                width: 100%;
+                align-items: center;
+                justify-content: space-between;
+                border: 1px solid transparent !important;
+
+
+                .nav-item {
+                    width: 33.3%;
+
+                    .nav-link {
+                        display: flex;
+                        padding: 14px 16px;
+                        justify-content: center;
+                        align-items: center;
+                        color: #5c5e60;
+                        text-align: center;
+                        white-space: nowrap;
+                        font-size: 12px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 120%;
+                        font-family: "helvetica";
+                        width: 100%;
+                        border: none !important;
+                        outline: none !important;
+                        border-bottom: 1px solid transparent; // 👈 default transparent border
+                    }
+
+                    .nav-link.active,
+                    .nav-item.show .nav-link {
+                        color: #141519 !important;
+                        background: transparent;
+                        border-bottom: 1px solid #141519 !important; // 👈 active tab border
+                    }
+                }
+            }
+        }
+
+        .acc_prnt_main {
+            width: 100%;
+        }
+
+        .maincontent {
+
+            .parentacc {
+                .mainacc {
+                    //   display: block !important;
+
+                    .accordion {
+                        margin: 0;
+                        padding: 0;
+                        outline: none;
+                        box-shadow: none;
+                        overflow: hidden;
+
+                        .accordion-item {
+                            background: transparent;
+                            padding: 0;
+                            margin: 0;
+                            box-shadow: none;
+                            outline: none;
+                            border: none;
+
+                            .accordion-header {
+                                border: none;
+                                box-shadow: none;
+                                outline: none;
+                                padding: 0;
+                                margin: 0;
+                                display: flex;
+                                align-items: center;
+                                justify-content: space-between;
+
+                                .accordion-button:not(.collapsed) {
+                                    box-shadow: none !important;
+                                }
+
+                                .accordion-button {
+                                    display: flex;
+                                    padding: 14px 0;
+                                    justify-content: space-between;
+                                    align-items: center;
+                                    width: 100%;
+                                    border-top: 1px solid #EBEBEB;
+                                    border-bottom: 1px solid #EBEBEB;
+                                    background: #FFF;
+                                    border-radius: 0px !important;
+                                    border-left: none;
+                                    border-right: none;
+
+                                    .parent {
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: space-between;
+                                        gap: 12px;
+                                        width: 100%;
+
+                                        .text {
+                                            display: flex;
+                                            align-items: center;
+                                            justify-content: flex-start;
+                                            gap: 6px;
+                                            color: #141519;
+                                            font-size: 12px;
+                                            font-family: "helvetica";
+                                            font-style: normal;
+                                            font-weight: 500;
+                                            line-height: 100%;
+                                            margin-bottom: 0px;
+                                            text-wrap: nowrap;
+
+                                            .span_text {
+                                                color: #4B4B4B;
+                                                font-size: 10px;
+                                                font-style: normal;
+                                                font-weight: 500;
+                                                line-height: 100%;
+                                            }
+
+                                            .text_from {
+                                                margin-right: -2px;
+                                                color: #4B4B4B;
+                                                font-size: 12px;
+                                                font-style: normal;
+                                                font-weight: 500;
+                                                line-height: 100%;
+                                            }
+                                        }
+
+
+
+                                        .second {
+
+                                            width: 100%;
+                                            display: flex;
+                                            flex-direction: column;
+                                            align-items: flex-start;
+                                            gap: 8px;
+
+                                            .parenttextacc {
+                                                display: flex;
+                                                align-items: center;
+                                                justify-content: flex-start;
+                                                gap: 8px;
+
+                                                .text {
+                                                    display: flex;
+                                                    align-items: center;
+                                                    justify-content: flex-start;
+                                                    gap: 4px;
+                                                    color: #141519;
+                                                    font-size: 12px;
+                                                    font-style: normal;
+                                                    font-weight: 500;
+                                                    font-family: "helvetica";
+                                                    line-height: 100%;
+                                                    margin-bottom: 0px;
+
+                                                    span {
+                                                        color: #616161;
+                                                        font-size: 12px;
+                                                        font-style: normal;
+                                                        font-weight: 500;
+                                                        font-family: "helvetica";
+                                                        line-height: 100%;
+                                                    }
+                                                }
+                                            }
+                                        }
+
+                                        .third {
+                                            width: 100%;
+                                        }
+
+                                        p {
+                                            padding: 0px !important;
+                                        }
+
+                                        .first {
+                                            display: flex;
+                                            flex-direction: column;
+                                            align-items: flex-start;
+                                            justify-content: space-between;
+                                            padding: 2px 0;
+                                            gap: 12px;
+
+                                        }
+
+                                        .hash_text {
+                                            color: #4B4B4B;
+                                            font-family: "helvetica";
+                                            font-size: 12px;
+                                            font-style: normal;
+                                            font-weight: 500;
+                                            line-height: 100%;
+                                            margin: 0px;
+                                            /* 12px */
+                                        }
+
+                                        .third {
+                                            display: flex;
+                                            flex-direction: column;
+                                            align-items: flex-start;
+                                            gap: 14px;
+                                            width: 100%;
+                                        }
+
+                                        .count_hash {
+                                            color: #898b8c;
+                                            font-size: 12px;
+                                            font-style: normal;
+                                            font-family: "helvetica";
+                                            font-weight: 500;
+                                            line-height: 100%;
+                                            /* 12px */
+                                            margin: 0px;
+                                        }
+
+                                        .text_assets_defi {
+                                            color: #141519;
+                                            font-size: 14px;
+                                            font-style: normal;
+                                            font-weight: 700;
+                                            line-height: 100%;
+                                            margin-right: 20px;
+                                        }
+                                    }
+                                }
+
+                            }
+                        }
+
+                        .accordion-body {
+                            border: none;
+                            box-shadow: none;
+                            outline: none;
+                            margin: 0;
+                            padding: 0px;
+
+                        }
+
+                        .contentwrapper_cnt {
+
+                            .header_acc {
+                                color: #141519;
+                                font-size: 14px;
+                                font-style: normal;
+                                font-weight: 700;
+                                line-height: 100%;
+                                padding: 16px 15px;
+                                border-bottom: 1px solid rgba(0, 112, 197, 0.05);
+                                background: #E9F3FB;
+                            }
+
+                            .accbodycnt {
+                                display: grid;
+                                grid-template-columns: 1fr 1fr 1fr 1fr;
+
+                                .firstcnt_acc {
+                                    display: flex;
+                                    flex-direction: column;
+                                    align-items: flex-start;
+
+                                    .text_header_first_acc {
+                                        color: #363636;
+                                        font-size: 12px;
+                                        font-style: normal;
+                                        font-weight: 500;
+                                        line-height: 100%;
+                                        padding: 16px 15px;
+                                        border-bottom: 1px solid rgba(0, 112, 197, 0.05);
+                                        width: 100%;
+                                    }
+
+                                    .text_under_acc {
+                                        padding: 16px 15px;
+                                        border-bottom: 1px solid rgba(0, 112, 197, 0.05);
+                                        color: #141519;
+                                        font-size: 14px;
+                                        font-style: normal;
+                                        font-weight: 500;
+                                        line-height: 100%;
+                                        width: 100%;
+                                        height: 107px;
+                                    }
+
+                                    .deposit_history {
+                                        height: 107px;
+                                        display: flex;
+                                        padding: 16px 15px;
+                                        flex-direction: column;
+                                        justify-content: flex-start;
+                                        align-items: flex-start;
+                                        gap: 13px;
+                                        width: 100%;
+                                        border-bottom: 1px solid rgba(0, 112, 197, 0.05);
+
+                                        .img_text_deposti {
+                                            display: flex;
+                                            align-items: center;
+                                            gap: 8px;
+
+                                            .text_assets_defi {
+                                                display: flex;
+                                                flex-direction: column;
+                                                justify-content: center;
+                                                align-items: flex-start;
+                                                gap: 6px;
+
+                                                .text {
+                                                    color: #141519;
+                                                    font-size: 14px;
+                                                    font-style: normal;
+                                                    font-weight: 500;
+                                                    line-height: 100%;
+                                                }
+
+                                                .textsec {
+                                                    color: #464646;
+                                                    font-size: 10px;
+                                                    font-style: normal;
+                                                    font-weight: 500;
+                                                    line-height: 100%;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

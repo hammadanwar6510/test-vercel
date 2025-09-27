@@ -1,0 +1,110 @@
+.footer__main {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    border-top: 1px solid #EBEBEB;
+    background: #FAFAFA;
+    padding: 50px 30px;
+
+    .footer__left {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-self: stretch;
+
+        .left__first {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .left__second {
+            color: #616161;
+            text-align: center;
+            font-family: "helvetica";
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 120%;
+            /* 14.4px */
+        }
+    }
+
+    .footer__right {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 55px;
+
+        ul {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+
+            .list__heading {
+                padding-bottom: 6px;
+                color: #141519;
+
+                font-family: "helvetica";
+                font-size: 14px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 100%;
+                /* 14px */
+
+            }
+
+            .item_footer {
+                color: #616161;
+                text-align: center;
+                font-family: "helvetica";
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 120%;
+            }
+
+            li {
+                color: #616161;
+                font-family: "helvetica";
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 120%;
+
+                a {
+                    color: #616161;
+                    text-align: center;
+                    font-family: "helvetica";
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 120%;
+                    /* 14.4px */
+                    text-decoration: none
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 990px) {
+    .footer__main {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .footer__main .footer__left {
+        gap: 30px;
+        align-items: flex-start;
+    }
+
+    .footer__main .footer__right {
+        grid-template-columns: 1fr 1fr;
+        gap: 55px;
+        justify-content: center;
+        width: 100%;
+    }
+}

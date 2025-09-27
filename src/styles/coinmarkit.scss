@@ -1,0 +1,731 @@
+.coin_markit {
+    background-color: #fff;
+    width: 100%;
+    padding: 0px 30px 0px 30px;
+
+    .tabs {
+        background-color: #fff;
+        padding: 50px 0px;
+
+        .mainbox {
+            border-radius: 15px;
+            border: 1px solid #ebebeb;
+
+            background: #fff;
+            padding: 5px 16px 15px 16px;
+            margin-top: 20px;
+
+            .uppercontent {
+                padding: 16px 15px 16px 0;
+                border-bottom: 1px solid #ebebeb;
+
+                h2 {
+                    color: #141519;
+                    font-size: 18px;
+                    font-family: "helvetica";
+                    font-style: normal;
+                    font-weight: 700;
+                    line-height: 100%;
+                    /* 18px */
+                }
+            }
+
+            .maintabsss {
+                .bannertabs {
+                    display: flex;
+                    // max-width: 368px;
+                    width: 100%;
+                    align-items: center;
+                    justify-content: space-between;
+                    border: 1px solid transparent !important;
+                    border-bottom: 1px solid #ebebeb !important; // 👈 sab tabs ke neeche border
+
+
+                    .nav-item {
+                        width: 33.3%;
+
+                        .nav-link {
+                            display: flex;
+                            padding: 14px 16px;
+                            justify-content: center;
+                            align-items: center;
+                            color: #5c5e60;
+                            text-align: center;
+                            white-space: nowrap;
+                            font-family: "helvetica";
+                            font-size: 12px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 120%;
+                            width: 100%;
+                            border: none !important;
+                            outline: none !important;
+                            border-bottom: 1px solid transparent; // 👈 default transparent border
+                        }
+
+                        .nav-link.active,
+                        .nav-item.show .nav-link {
+                            color: #0070C5 !important;
+                            background: transparent;
+                            border-bottom: 1px solid #0070C5 !important;
+                        }
+                    }
+                }
+            }
+
+
+
+        }
+    }
+
+    .green {
+        color: #16c784 !important;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 100%;
+        display: flex;
+        font-family: "helvetica";
+        align-items: center;
+        justify-content: flex-start;
+        gap: 3px;
+    }
+
+    .red {
+        color: #ea3943;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 100%;
+        font-family: "helvetica";
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 3px;
+    }
+
+    .token_img_prnt {
+        width: 22px;
+        height: 22px;
+        border-radius: 100.63px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        object-fit: cover;
+        object-position: center;
+        overflow: hidden;
+
+        .token_img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+    }
+
+    .accordion-button::after {
+        flex-shrink: 0;
+        width: 12px;
+        height: 12px;
+        margin: 0px;
+        content: "";
+        // background-image: url(data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23212529'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e);
+        // background: url(../../../assets/acc.svg) !important;
+        background-repeat: no-repeat;
+        background-position: center;
+        // background-size: 1.25rem;
+        transition: transform 0.2s ease-in-out;
+    }
+
+    .dastopmain {
+        border-radius: 15px;
+        border: 1px solid #ebebeb;
+        padding: 5px 25px 15px 25px;
+        background: #fff;
+        width: 100%;
+        margin-top: 20px;
+        margin-bottom: 12px;
+
+        .parenthead {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+
+            .leftside {
+                display: flex;
+                padding: 16px 15px 16px 0;
+                align-items: center;
+                flex: 1 0 0;
+                border-bottom: 1px solid #ebebeb;
+
+                .heading {
+                    color: #141519;
+                    font-size: 18px;
+                    font-style: normal;
+                    font-weight: 700;
+                    line-height: 100%;
+                    font-family: "helvetica";
+                }
+            }
+
+            .rightside {
+                .nav-tabs .nav-link {
+                    padding: 14px 16px;
+                    color: #5c5e60;
+                    text-align: center;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    border-radius: none;
+                    font-family: "helvetica";
+                    line-height: 100%;
+                    /* 12px */
+                    border: none !important;
+                    border-radius: unset !important;
+                }
+
+                .nav-tabs .nav-link.active {
+                    color: #0070C5 !important;
+                    background: transparent;
+                    border-bottom: 1px solid #0070C5 !important;
+                    text-align: center;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 700;
+                    font-family: "helvetica";
+                    line-height: 100%;
+                    /* 12px */
+                    border-radius: unset !important;
+                }
+            }
+        }
+
+        .main-card {
+            // border-radius: 10px;
+
+            width: 100%;
+            overflow: hidden;
+
+            .table-responsive {
+                .table {
+                    margin: 0px;
+
+                    th {
+                        color: #4b4b4b;
+                        font-size: 12px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 120%;
+                        /* 12px */
+                        letter-spacing: 0.1px;
+                        vertical-align: middle;
+                        border: none;
+                        font-family: "helvetica";
+                        white-space: nowrap;
+                        padding: 16px 15px;
+                    }
+
+                    td {
+                        vertical-align: middle;
+                        border-top: 1px solid #ebebeb !important;
+                        white-space: nowrap;
+                        padding: 16px 15px;
+                        color: #141519;
+                        font-size: 12px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+
+                        /* 12px */
+                        .paratbl {
+                            color: #141519;
+                            font-size: 14px;
+                            font-style: normal;
+                            font-weight: 500;
+                            font-family: "helvetica";
+                            line-height: 100%;
+                            display: flex;
+                            align-items: center;
+                            justify-content: flex-start;
+                            gap: 4px;
+
+                            span {
+                                color: #616161;
+                                font-size: 12px;
+                                font-style: normal;
+                                font-weight: 500;
+                                font-family: "helvetica";
+                                line-height: 100%;
+                            }
+                        }
+
+                        .span_tag {
+                            padding: 6px 10px;
+                            color: #16C784;
+                            font-size: 12px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            border-radius: 50px;
+                            background: rgba(22, 199, 132, 0.10);
+                        }
+
+
+
+                        .parenttbl {
+                            display: flex;
+                            align-content: center;
+                            justify-content: flex-start;
+                            gap: 8px;
+
+                            .tokensvg {
+                                width: 28px;
+                                height: 28px;
+                                border-radius: 53.63px;
+                                display: flex;
+                                justify-content: center;
+                                align-items: center;
+                                object-fit: cover;
+                                object-position: center;
+                                overflow: hidden;
+
+
+                                .img_token_table {
+                                    width: 100%;
+                                    height: 100%;
+                                    object-fit: cover;
+                                    object-position: center;
+                                }
+                            }
+
+                            .paratbl {
+                                color: #141519;
+                                font-size: 14px;
+                                font-style: normal;
+                                font-weight: 500;
+                                line-height: 100%;
+                                display: flex;
+                                font-family: "helvetica";
+
+                                align-items: center;
+                                justify-content: flex-start;
+                                gap: 4px;
+
+                                span {
+                                    color: #616161;
+                                    font-size: 12px;
+                                    font-style: normal;
+                                    font-weight: 500;
+                                    font-family: "helvetica";
+                                    line-height: 100%;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+
+    }
+}
+
+.coin_container {
+    width: 100%;
+}
+
+
+
+.acc_btn {
+    border-radius: 40px;
+    background: #EBF4FB;
+    padding: 14px 24px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    width: 100%;
+    border: none;
+    justify-content: center;
+    color: #0070C5;
+    text-align: center;
+    font-family: "helvetica";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 100%;
+    margin-top: 15px;
+}
+
+@media(max-width:600px) {
+    .mobileview_coinmarkite {
+        display: block !important;
+
+        .mainbox {
+            border-radius: 15px;
+            border: 1px solid #ebebeb;
+
+            background: #fff;
+            padding: 5px 16px 15px 16px;
+            margin-top: 20px;
+            margin-bottom: 30px;
+
+            .uppercontent {
+                padding: 16px 15px 16px 0;
+                border-bottom: 1px solid #ebebeb;
+
+                h2 {
+                    color: #141519;
+                    font-size: 18px;
+                    font-style: normal;
+                    font-family: "helvetica";
+                    font-weight: 700;
+                    line-height: 100%;
+                    /* 18px */
+                }
+            }
+
+            .maintabsss {
+                .bannertabs {
+                    margin-top: 12px;
+                    display: flex;
+                    // max-width: 368px;
+                    width: 100%;
+                    align-items: center;
+                    justify-content: space-between;
+                    border: 1px solid transparent !important;
+                    border-bottom: 1px solid #ebebeb !important; // 👈 sab tabs ke neeche border
+
+
+                    .nav-item {
+                        width: 33.3%;
+
+                        .nav-link {
+                            display: flex;
+                            padding: 14px 16px;
+                            justify-content: center;
+                            align-items: center;
+                            color: #5c5e60;
+                            text-align: center;
+                            white-space: nowrap;
+                            font-size: 12px;
+                            font-style: normal;
+                            font-weight: 700 !important;
+                            line-height: 120%;
+                            font-family: "helvetica";
+                            width: 100%;
+                            border: none !important;
+                            outline: none !important;
+                            border-bottom: 1px solid transparent; // 👈 default transparent border
+                        }
+
+                        .nav-link.active,
+                        .nav-item.show .nav-link {
+                            color: #0070C5 !important;
+                            background: transparent;
+                            border-bottom: 1px solid #0070C5 !important; // 👈 active tab border
+                        }
+                    }
+                }
+            }
+
+
+        }
+    }
+}
+
+.mobileview_coinmarkite {
+    display: none;
+}
+
+@media(max-width:991px) {
+
+    .desktop_view {
+        display: none;
+    }
+
+    .mobileview_coinmarkite {
+        display: block !important;
+        gap: 10px;
+
+
+        .maincontent {
+            margin-top: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .parentacc {
+                .mainacc {
+                    //   display: block !important;
+                    margin-top: 0;
+
+                    .accordion {
+                        margin: 0;
+                        padding: 0;
+                        outline: none;
+                        box-shadow: none;
+                        border-radius: 15px;
+                        border: 1px solid #ebebeb;
+                        background: #fff;
+
+                        overflow: hidden;
+
+                        .accordion-item {
+                            background: transparent;
+                            padding: 0;
+                            margin: 0;
+                            box-shadow: none;
+                            outline: none;
+                            border: none;
+
+                            .accordion-header {
+                                border: none;
+                                box-shadow: none;
+                                outline: none;
+                                padding: 0;
+                                margin: 0;
+                                display: flex;
+                                align-items: center;
+                                justify-content: space-between;
+
+                                .accordion-button {
+                                    background: #fbfbfb;
+                                    padding: 20px;
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: space-between;
+                                    border: none !important;
+                                    box-shadow: none;
+                                    border-bottom: 1px solid #EBEBEB;
+
+                                    .parent {
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: space-between;
+                                        gap: 12px;
+                                        width: 100%;
+
+                                        .text {
+                                            display: flex;
+                                            align-items: center;
+                                            justify-content: flex-start;
+                                            gap: 4px;
+                                            color: #141519;
+                                            font-size: 12px;
+                                            font-family: "helvetica";
+                                            font-style: normal;
+                                            font-weight: 500;
+                                            line-height: 100%;
+                                            margin-bottom: 0px;
+                                        }
+
+
+
+                                        .second {
+
+                                            width: 100%;
+                                            display: flex;
+                                            flex-direction: column;
+                                            align-items: flex-start;
+                                            gap: 8px;
+
+                                            .parenttextacc {
+                                                display: flex;
+                                                align-items: center;
+                                                justify-content: flex-start;
+                                                gap: 8px;
+
+                                                .text {
+                                                    display: flex;
+                                                    align-items: center;
+                                                    justify-content: flex-start;
+                                                    gap: 4px;
+                                                    color: #141519;
+                                                    font-size: 12px;
+                                                    font-style: normal;
+                                                    font-weight: 500;
+                                                    font-family: "helvetica";
+                                                    line-height: 100%;
+                                                    margin-bottom: 0px;
+
+                                                    span {
+                                                        color: #616161;
+                                                        font-size: 12px;
+                                                        font-style: normal;
+                                                        font-weight: 500;
+                                                        font-family: "helvetica";
+                                                        line-height: 100%;
+                                                    }
+                                                }
+                                            }
+                                        }
+
+                                        .third {
+                                            width: 100%;
+                                        }
+
+                                        p {
+                                            padding: 0px !important;
+                                        }
+
+                                        .first {
+                                            display: flex;
+                                            flex-direction: column;
+                                            align-items: flex-start;
+                                            justify-content: space-between;
+                                            padding: 2px 0;
+                                            gap: 12px;
+
+                                        }
+
+                                        .hash_text {
+                                            color: #4B4B4B;
+                                            font-family: "helvetica";
+                                            font-size: 12px;
+                                            font-style: normal;
+                                            font-weight: 500;
+                                            line-height: 100%;
+                                            margin: 0px;
+                                            /* 12px */
+                                        }
+
+                                        .third {
+                                            display: flex;
+                                            flex-direction: column;
+                                            align-items: flex-start;
+                                            gap: 8px;
+                                            width: 100%;
+                                        }
+
+                                        .count_hash {
+                                            color: #898b8c;
+                                            font-size: 12px;
+                                            font-style: normal;
+                                            font-family: "helvetica";
+                                            font-weight: 500;
+                                            line-height: 100%;
+                                            /* 12px */
+                                            margin: 0px;
+                                        }
+                                    }
+                                }
+
+                            }
+                        }
+
+                        .accordion-body {
+                            border: none;
+                            box-shadow: none;
+                            outline: none;
+                            margin: 0;
+                            padding: 14px 20px;
+
+                            .contentwrapper {
+                                .parentwrapper {
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: space-between;
+                                    gap: 12px;
+                                    margin-bottom: 22px;
+
+                                    .left {
+                                        width: 100%;
+
+                                        h6 {
+                                            color: #4b4b4b;
+                                            margin-bottom: 8px;
+                                            font-size: 12px;
+                                            font-style: normal;
+                                            font-family: "helvetica";
+                                            font-weight: 500;
+                                            line-height: 100%;
+                                        }
+
+                                        .text_acc_markite_coin {
+                                            color: #141519;
+                                            font-size: 12px;
+                                            font-style: normal;
+                                            font-weight: 500;
+                                            line-height: 180%;
+                                        }
+
+                                        .red {
+                                            color: #ea3943;
+                                            font-size: 12px;
+                                            font-style: normal;
+                                            font-weight: 500;
+                                            font-family: "helvetica";
+                                            line-height: 100%;
+                                            display: flex;
+                                            align-items: center;
+                                            justify-content: flex-start;
+                                            gap: 3px;
+                                        }
+                                    }
+
+                                    .tag_high {
+                                        padding: 6px 10px;
+                                        border-radius: 50px;
+                                        background: rgba(22, 199, 132, 0.10);
+                                        color: #16C784;
+                                        font-size: 12px;
+                                        font-style: normal;
+                                        font-weight: 400;
+                                        line-height: 100%;
+                                    }
+                                }
+
+                                .graph {
+                                    .uppertext {
+                                        color: #4b4b4b;
+                                        font-size: 12px;
+                                        font-style: normal;
+                                        font-weight: 500;
+                                        font-family: "helvetica";
+                                        line-height: 100%;
+                                        margin-bottom: 8px;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+
+    .coin_markit {
+        padding: 0px 20px 0px 20px;
+    }
+
+    .coin_markit .dastopmain .parenthead {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .coin_markit .dastopmain .parenthead .leftside {
+        width: 100%;
+    }
+
+    .rightside {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .nav-tabs {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-wrap: nowrap;
+    }
+
+    .nav-item {
+        width: 100%;
+    }
+
+    .nav-link {
+        width: 100%;
+    }
+}

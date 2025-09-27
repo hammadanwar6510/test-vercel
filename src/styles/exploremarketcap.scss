@@ -1,0 +1,638 @@
+.Explore_markitcap_prnt {
+    background: #FFF;
+
+    .tagline_markitcap {
+        color: #141519;
+        font-family: "helvetica";
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 100%;
+        margin-bottom: 14px;
+        margin-top: 30px;
+
+
+    }
+
+    .text_marketcap_header {
+        color: #656565;
+        font-family: "helvetica";
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 100%;
+        margin-bottom: 35px;
+
+    }
+
+    .markit_main {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        width: 100%;
+
+        .markit_left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            width: 100%;
+            max-width: 320px;
+            width: 100%;
+
+            .bg_color_change {
+                border-radius: 15px;
+                border: 1px solid #EBEBEB;
+                background: linear-gradient(180deg, #FFF 0%, #FFFCEF 100%) !important;
+            }
+
+            .season_div {
+                padding: 15px;
+                border-radius: 15px;
+                width: 100%;
+                border: 1px solid #EBEBEB;
+                background: linear-gradient(180deg, #FFF 0%, #F4F6FF 100%);
+
+
+                .coin_name_sec {
+                    margin-bottom: 6px !important;
+                }
+
+                .coin_name {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    width: 100%;
+                    margin-bottom: 15px;
+
+                    .alt_season {
+                        color: #616161;
+                        font-family: "helvetica";
+                        font-size: 12px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                        margin: 0px;
+                    }
+
+                    svg {
+                        cursor: pointer;
+                    }
+
+                }
+
+                .tag_count {
+                    display: flex;
+                    height: 65px;
+                    padding: 5px 0;
+                    flex-direction: column;
+                    justify-content: space-between;
+                    align-items: flex-start;
+                    width: 100%;
+
+                    .count_div {
+                        color: #141519;
+                        font-family: "helvetica";
+                        font-size: 18px;
+                        font-style: normal;
+                        font-weight: 700;
+                        line-height: 100%;
+
+                        span {
+                            color: #7E7E7E;
+                            font-family: "helvetica";
+                            font-size: 18px;
+                            font-style: normal;
+                            font-weight: 700;
+                            line-height: 100%;
+                        }
+                    }
+
+                    .tag_line_prnt {
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        width: 100%;
+
+                        .bitcoin {
+                            color: #7E7E7E;
+                            text-align: center;
+                            font-family: "helvetica";
+                            font-size: 10px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                            margin: 0px;
+                        }
+                    }
+
+
+
+                    .dot {
+                        position: absolute;
+                        top: 50%;
+                        transform: translate(-50%, -50%);
+                        width: 18px;
+                        height: 18px;
+                        background: black;
+                        border-radius: 50%;
+                    }
+
+                }
+
+                .chart_main {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    width: 100%;
+
+                    // .chart_gage {
+                    //     width: 110px;
+                    //     height: 68px;
+                    // }
+
+                    .feargrid {
+                        height: 68px;
+                        max-width: 118px;
+                        width: 100%;
+                        padding: 4px 7.059px 2px 6px;
+                    }
+
+                    .right_count {
+                        display: flex;
+                        width: 139px;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: flex-start;
+                        gap: 3px;
+
+                        .now_count {
+                            display: flex;
+                            padding: 6px 8px;
+                            justify-content: space-between;
+                            align-items: center;
+                            width: 100%;
+                            border-radius: 50px;
+                            background: linear-gradient(90deg, rgba(250, 246, 221, 0.00) 0%, #FAF6DD 100%);
+
+                            .tag_now {
+                                color: #5C5E60;
+                                font-family: "helvetica";
+                                font-size: 10px;
+                                font-style: normal;
+                                font-weight: 500;
+                                line-height: 100%;
+                            }
+
+                            .count-result {
+                                color: #F2CE0E;
+                                font-family: "helvetica";
+                                font-size: 10px;
+                                font-style: normal;
+                                font-weight: 700;
+                                line-height: 100%;
+                            }
+
+                            .green_color {
+                                color: #16C784 !important;
+                            }
+                        }
+                    }
+                }
+
+
+
+
+
+            }
+
+
+        }
+
+        .markit_middle {
+
+            width: 100%;
+            border: 1px solid #EBEBEB;
+            border-radius: 15px;
+
+            .header_table {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                border-bottom: 1px solid #EBEBEB;
+
+                padding: 15px;
+
+                .tag_table {
+                    color: #141519;
+                    font-family: "helvetica";
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                    text-transform: capitalize;
+                }
+
+                svg {
+                    cursor: pointer;
+                }
+
+            }
+
+            .table_sec_color {
+                background: linear-gradient(180deg, #FFF 0%, #FFF4F5 100%) !important;
+            }
+
+            .third_color_table {
+                background: linear-gradient(180deg, #FFF 0%, #F4F6FF 100%) !important;
+            }
+
+            .tableprnt {
+                width: 100%;
+                padding: 0px 15px;
+                border-radius: 0px 0px 15px 15px;
+
+                overflow: hidden;
+                background: linear-gradient(180deg, #FFF 0%, #EDFFF8 100%);
+
+
+
+
+                tbody {
+                    .table_last_row {
+                        border-bottom: none !important;
+                    }
+
+                    .tablerowmain {
+                        border-bottom: 1px solid #EBEBEB;
+
+                        .padding_tabledata {
+                            padding-left: 15px !important;
+                        }
+
+                        .tabledata {
+                            color: #141519;
+                            font-family: "helvetica ";
+                            font-size: 12px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                            margin: 0px;
+                            padding-top: 10px !important;
+                            padding-bottom: 10px !important;
+
+                            .innerlineone {
+                                display: flex;
+                                height: 20px;
+                                align-items: center;
+                                gap: 6px;
+
+                                span {}
+
+                                .userprnt {
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: center;
+
+                                    .token_table_img {
+
+                                        width: 20px;
+                                        height: 20px;
+                                        border-radius: 100.63px;
+                                        display: flex;
+                                        justify-content: center;
+                                        align-items: center;
+                                        object-fit: cover;
+                                        object-position: center;
+                                        overflow: hidden;
+
+                                        .tableimg {
+                                            width: 100%;
+                                            height: 100%;
+                                            object-fit: cover;
+                                            object-position: center;
+                                        }
+                                    }
+
+                                }
+
+                                .nametable {
+                                    color: #4B4B4B;
+                                    font-family: "helvetica";
+                                    font-size: 12px;
+                                    font-style: normal;
+                                    font-weight: 500;
+                                    line-height: 100%;
+                                    margin: 0px;
+                                }
+
+                                .red_color {
+                                    color: #EA3943;
+                                }
+                            }
+                        }
+
+                        .pinkcolor {}
+                    }
+                }
+            }
+        }
+
+
+    }
+
+    .markit_values {
+        margin-top: 6px;
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        width: 100%;
+        margin-bottom: 30px;
+
+        .season_div {
+            padding: 15px;
+            border-radius: 15px;
+            width: 100%;
+            border: 1px solid #EBEBEB;
+            background: linear-gradient(180deg, #FFF 0%, #F4F6FF 100%);
+
+            .name_tag {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+
+                .user_detail {
+                    display: flex;
+                    height: 12px;
+                    align-items: center;
+                    gap: 5px;
+
+                    .profile_img {
+                        width: 18px;
+                        height: 18px;
+                        border-radius: 40px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        object-fit: cover;
+                        object-position: center;
+                        overflow: hidden;
+
+
+                        .profile_img_tag {
+                            width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                            object-position: center;
+                        }
+                    }
+
+                    .tag_name {
+                        color: #141519;
+                        font-family: "helvetica";
+                        font-size: 12px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                        /* 12px */
+                    }
+
+                    svg {}
+
+                    // status icon
+                }
+
+                .movethe_data {
+                    svg {}
+
+                    // left arrow
+                    svg {}
+
+                    // right arrow
+                }
+            }
+
+            .text_move_data {
+                color: #141519;
+                font-family: "helvetica";
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 120%;
+                /* 14.4px */
+                max-width: 233px;
+                width: 100%;
+            }
+
+            .coin_name {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+                margin-bottom: 14px;
+                margin-bottom: 15px;
+
+                .alt_season {
+                    color: #616161;
+                    font-family: "helvetica";
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                    margin: 0px;
+                }
+
+                svg {
+                    cursor: pointer;
+                }
+
+            }
+
+            .number_values {
+                display: flex;
+                height: 28px;
+                align-items: center;
+                gap: 6px;
+                flex-shrink: 0;
+
+                .value_count {
+                    color: #141519;
+                    font-family: "helvetica";
+                    font-size: 20px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 100%;
+                }
+
+                .value_percent {
+                    display: flex;
+                    align-items: center;
+                    gap: 3px;
+
+
+
+                    .percent_digit {
+                        color: #464646;
+                        font-family: "helvetica";
+                        font-size: 10px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: 100%;
+                    }
+
+
+                }
+            }
+
+            .coint_prnt {
+                display: flex;
+                height: 28px;
+                align-items: center;
+                gap: 18px;
+
+                .coin_line {
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+
+                    .imgcoin {
+                        width: 24px;
+                        height: 24px;
+                        border-radius: 53.63px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        object-fit: cover;
+                        object-position: center;
+                        overflow: hidden;
+
+                        .img_token {
+                            width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                            object-position: center;
+                        }
+                    }
+
+                    .left_coin {
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: flex-start;
+                        gap: 2px;
+
+                        .coin_namne {
+                            color: #464646;
+                            font-family: "helvetica";
+                            font-size: 10px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+
+                        }
+
+                        .coin_percent {
+                            color: #141519;
+                            font-family: "helvetica";
+                            font-size: 12px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 100%;
+                        }
+                    }
+                }
+            }
+        }
+
+
+    }
+
+}
+
+.progressbar {
+    width: 100%;
+    position: relative;
+}
+
+g.needle {
+    display: none !important;
+}
+
+.chartinner_type {
+    position: relative;
+
+}
+
+@media(max-width:991px) {
+    .Explore_markitcap_prnt .markit_main {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .Explore_markitcap_prnt .markit_values {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .Explore_markitcap_prnt .tagline_markitcap {
+        font-size: 22px;
+    }
+}
+
+.gauge-bar {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    height: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 30px auto;
+    background: transparent;
+}
+
+.segments {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.seg {
+    flex: 1;
+}
+
+.seg-1 {
+    background: #EA3943;
+}
+
+.seg-2 {
+    background: #EA8C00;
+}
+
+.seg-3 {
+    background: #F3D42F;
+}
+
+.seg-4 {
+    background: #93D900;
+}
+
+.seg-5 {
+    background: #16C784;
+}
+
+.dot {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 16px;
+    height: 16px;
+    background: #000;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    transition: left 0.4s ease;
+    /* smooth move */
+}
